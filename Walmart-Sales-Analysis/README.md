@@ -129,17 +129,27 @@ Statistical association is interpreted carefully and is not treated as proof of 
 
 ## 💡 Business Insights
 
-The analysis provides insights into:
+## 📊 Key Findings
 
-- Store-level sales performance
-- Seasonal sales patterns
-- Holiday-week performance
-- Store performance consistency
-- Economic relationships with sales
-- Unusual sales periods
-- Year-over-year business growth
+Based on the analysis:
 
-These insights can support decisions related to inventory planning, staffing, promotions, store performance monitoring, and sales strategy.
+- Total Walmart sales in the dataset were approximately **$6.74 billion**.
+- Average weekly sales were approximately **$1.05 million**.
+- **Store 20** was the highest-performing store, generating approximately **$301.40 million** in total sales.
+- **Store 33** had the lowest total sales at approximately **$37.16 million**.
+- **July** was the strongest month, generating approximately **$650.01 million** in sales.
+- Average sales differed by approximately **7.84%** between holiday and non-holiday weeks.
+- **2011** recorded the strongest year-over-year sales growth at approximately **6.96%**.
+
+## 💼 Business Recommendations
+
+Based on these findings:
+
+1. Investigate the operational and market factors contributing to Store 20's strong performance.
+2. Examine Store 33 to identify opportunities for improving sales performance.
+3. Consider July's stronger sales pattern when planning inventory and staffing.
+4. Analyze holiday-period demand when planning promotions and inventory.
+5. Continue monitoring year-over-year growth to evaluate long-term sales performance.
 
 ---
 
