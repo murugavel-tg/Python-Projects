@@ -98,17 +98,21 @@ Relationships between Weekly Sales and:
 
 ## 📊 Visualizations
 
-The notebook includes:
+### Top 10 Stores by Total Sales
 
-- Top 10 Stores by Total Sales
-- Monthly Sales Trend
-- Holiday vs Non-Holiday Sales
-- Yearly Sales Trends
-- Top 5 Store Yearly Trends
-- Correlation Heatmap
-- Weekly Sales Distribution
-- Year-over-Year Growth
-- Store Performance Heatmap
+![Top 10 Stores](visualizations/top_10_stores.png)
+
+### Monthly Sales Trend
+
+![Monthly Sales Trend](visualizations/monthly_sales_trend.png)
+
+### Holiday vs Non-Holiday Sales
+
+![Holiday Comparison](visualizations/holiday_vs_nonholiday.png)
+
+### Store Performance by Year
+
+![Store Year Heatmap](visualizations/store_year_heatmap.png)
 
 ---
 
